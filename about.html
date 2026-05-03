@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن المشروع - منصة دواءك</title>
+
+    <!-- ربط ملفات الـ CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">
+                <i class="fas fa-clinic-medical"></i> دواءك
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li>
+                <a href="track.html" class="track-link">
+                    <i class="fas fa-shipping-fast"></i> تتبع طلبك
+                </a>
+            </li>
+            <!-- هذا الزر الآن يأخذ كلاس active ليوضح للمستخدم أنه في هذه الصفحة -->
+            <li><a href="about.html" class="active"><i class="fas fa-info-circle"></i> فريق العمل </a></li>
+        </ul>
+    </nav>
+
+    <div class="track-container-page"
+        style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; direction: rtl;">
+
+        <!-- أولاً: قسم الهيدر (بنفس تنسيق الصورة ولكن باللون الأخضر القديم) -->
+        <div
+            style="background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%); padding: 80px 20px; text-align: center; color: white; border-radius: 0 0 50px 50px; box-shadow: 0 10px 30px rgba(40, 167, 69, 0.15);">
+            <h1 style="font-size: 3em; font-weight: bold; margin-bottom: 10px;">عن منصة دواءك</h1>
+            <p style="font-size: 1.4em; opacity: 0.95; max-width: 800px; margin: 0 auto; line-height: 1.6;">
+                أسرع طريق للوصول للأدوية الناقصة في منطقتك.. نظام متكامل لربط المرضى بالصيدليات وتوفير الجهد.
+            </p>
+        </div>
+
+        <!-- ثانياً: قسم فريق العمل -->
+        <div style="background-color: #f4f7f6; padding: 60px 20px;">
+
+            <h2 style="text-align: center; color: #2c3e50; margin-bottom: 40px; font-size: 2.2em; font-weight: 600;">
+                ابدأ بالتعرف على فريق العمل الآن..
+            </h2>
+
+            <!-- المصفوفة Grid 3x3 -->
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1150px; margin: 0 auto;">
+
+                <!-- كارت الفريق (يتكرر لكل عضو) -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745; transition: transform 0.3s ease;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">يوسف ناصر</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 2 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">عبدالرحمن بدوي</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 3 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">يوسف سعد</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 4 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">يوسف الشحات</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 5 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">منصور العوضي</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 6 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">محمد خالد</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 7 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">أحمد سمير</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 8 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">أحمد تامر</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+                <!-- كارت 9 -->
+                <div
+                    style="background: white; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.06); padding: 35px; text-align: center; border-top: 5px solid #28a745;">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #28a745; margin-bottom: 20px;"></i>
+                    <h3 style="color: #333; margin: 10px 0; font-size: 1.4em;">عبدالرحمن الدسوقي</h3>
+                    <p style="color: #28a745; font-weight: bold; margin-bottom: 20px;">Software Engineering</p>
+                    <div
+                        style="background: #e9f7ef; padding: 12px; border-radius: 10px; font-size: 0.95em; color: #444;">
+                        كلية الحاسبات والمعلومات - جامعة المنصورة
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

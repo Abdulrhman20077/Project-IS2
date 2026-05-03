@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"> <!-- لضبط اللغة للعربية والاتجاه من اليمين لليسار -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة دواءك - ابحث عن دوائك</title>
+
+    <!-- هنا نربط ملف الستايل (CSS) الذي سيعطي الألوان والشكل -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- مكتبة أيقونات خارجية لجعل الشكل أجمل -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- 1. شريط التنقل (اللوجو والقائمة) -->
+    <!-- 1. شريط التنقل (اللوجو والقائمة) -->
+    <nav class="navbar">
+        <div class="logo">
+                    <a href="project.html" style="text-decoration: none; color: inherit;">
+                            <i class="fas fa-clinic-medical"></i> دواءك
+                        </a>
+                </div>
+        <ul class="nav-links">
+            <li><a href="project.html" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <!-- الأيقونة الجديدة التي تنقل لصفحة التتبع -->
+            <li>
+                <a href="track.html" class="track-link">
+                    <i class="fas fa-shipping-fast"></i> تتبع طلبك
+                </a>
+            </li>
+            <li><a href="about.html"><i class="fas fa-info-circle"></i> فريق العمل </a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. الجزء الرئيسي (عنوان الموقع ومربع البحث) -->
+    <header class="hero-section">
+        <div class="content">
+            <h1>أهلاً بك في منصة دواءك</h1>
+            <p>أسرع طريق للوصول للأدوية الناقصة في منطقتك</p>
+
+            <div class="search-box">
+                <input type="text" id="med-search" placeholder="اكتب اسم الدواء بالإنجليزية (مثلاً: Panadol)">
+                <button class="search-btn">
+                    <i class="fas fa-search"></i> بحث
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- 3. مكان عرض النتائج (يتم ملؤه تلقائياً بواسطة JavaScript) -->
+    <main class="results-area">
+        <h2 id="result-status">ابدأ البحث الآن..</h2>
+        <div class="cards-container" id="results-container">
+            <!-- الكروت ستظهر هنا -->
+        </div>
+    </main>
+    <!-- نافذة تأكيد الطلب (Modal) -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3><i class="fas fa-shopping-cart"></i> تأكيد حجز الدواء</h3>
+            <p id="modal-med-name"></p>
+            <hr>
+            <form id="orderForm">
+                <label>اسم المريض:</label>
+                <input type="text" id="patientName" placeholder="أدخل اسمك بالكامل" required>
+
+                <label>رقم التواصل:</label>
+                <input type="tel" id="patientPhone" placeholder="01xxxxxxxxx" required>
+
+                <label>العنوان بالتفصيل:</label>
+                <input type="text" id="patientPhone" required>
+
+                <button type="submit" class="confirm-btn">إرسال الطلب للصيدلية</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 4. ربط ملف الجافا سكريبت الذي سيقوم بعملية البحث -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

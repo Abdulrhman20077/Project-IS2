@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>تتبع الطلب - دواءك</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+                        <a href="index.html" style="text-decoration: none; color: inherit;">
+                                <i class="fas fa-clinic-medical"></i> دواءك
+                            </a>
+                    </div>
+        <ul class="nav-links">
+            <!-- تعديل الرابط وإضافة سهم العودة -->
+            <li>
+                <a href="index.html" class="back-link">
+                    <i class="fas fa-chevron-right"></i> العودة للرئيسية
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="track-container-page">
+        <div class="track-card">
+            <!-- أيقونة تتبع متحركة خفيفة -->
+            <div class="track-icon-header">
+                <i class="fas fa-truck-loading fa-3x" style="color: #007bff; margin-bottom: 15px;"></i>
+            </div>
+            <h2>تتبع حالة طلبك</h2>
+            <p>أدخل رقم الهاتف المرتبط بطلبك لمعرفة التفاصيل</p>
+
+            <div class="search-box">
+                <input type="text" id="track-phone-page" placeholder="مثال: 01012345678">
+                <button onclick="checkOrderStatus()" class="search-btn">
+                    <i class="fas fa-search-location"></i> تتبع
+                </button>
+            </div>
+
+            <div id="status-result" class="status-result"></div>
+        </div>
+    </div>
+
+    <script>
+        function checkOrderStatus() {
+            const phone = document.getElementById('track-phone-page').value;
+            const result = document.getElementById('status-result');
+
+            if (phone === "") {
+                alert("من فضلك أدخل رقم الموبايل المسجل");
+                return;
+            }
+
+            // إظهار النتيجة بتأثير بسيط 
+            result.style.display = "block";
+            result.style.opacity = "0";
+            setTimeout(() => { result.style.opacity = "1"; }, 10);
+
+            // محاكاة لنتيجة البحث 
+            result.innerHTML = `
+            <div class="order-info" style="text-align: right; border-top: 2px solid #eee; padding-top: 20px;">
+                <p><strong><i class="fas fa-info-circle"></i> حالة الطلب: </strong> <span class="badge">قيد المعالجة</span></p>
+                <p style="margin-top: 10px;"><strong><i class="fas fa-hospital"></i> الصيدلية: </strong> صيدلية الطرشوبي</p>
+                <p style="margin-top: 10px;"><strong><i class="fas fa-clock"></i> الوقت المتوقع: </strong> خلال ساعتين</p>
+                <hr style="opacity: 0.1; margin: 15px 0;">
+                <p style="font-size: 12px; color: #666; text-align: center;">تم إرسال رسالة نصية فور جاهزية الدواء للاستلام</p>
+            </div>
+`;
+        } 
+    </script>
+</body>
+
+</html>
